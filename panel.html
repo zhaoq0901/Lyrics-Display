@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Spotify Lyrics Panel</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="toolbar">
+      <span class="mark" aria-hidden="true">♪</span>
+      <div class="spacer"></div>
+      <button id="sync" class="sync-button" title="Return to the current lyric" aria-label="Sync lyrics to the current line">↻ <span>Sync</span></button>
+      <label class="size-control" title="Lyrics size"><span>A</span><input id="size" type="range" min="16" max="38" value="28"><span class="large-a">A</span></label>
+      <button id="settings" class="icon-button" aria-label="Display settings" title="Display settings">⚙</button>
+    </header>
+    <section id="lyrics" class="lyrics" aria-live="polite">
+      <p class="message">Connect to Spotify to see lyrics.</p>
+    </section>
+    <footer id="controls" class="controls">
+      <div class="timeline"><span id="current">0:00</span><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Seek through the song"><span id="duration">0:00</span></div>
+      <div class="transport">
+        <button data-action="previous" aria-label="Previous song" title="Previous">|◀</button>
+        <button data-action="toggle" id="play" class="play" aria-label="Play or pause">▶</button>
+        <button data-action="next" aria-label="Next song" title="Next">▶|</button>
+      </div>
+    </footer>
+    <aside id="settings-pop" class="settings-pop" hidden>
+      <label><input type="checkbox" id="show-controls" checked> Show player controls</label>
+      <button id="spotify-link">Open Spotify</button>
+    </aside>
+  </main>
+  <script src="panel.js"></script>
+</body>
+</html>
+
+
+
+
